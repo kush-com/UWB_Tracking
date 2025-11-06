@@ -1,0 +1,25 @@
+BU01 is an ultra wideband (UWB) transceiver module based on Decawave's DW1000 design. The module integrates antennas, all RF circuits, power management and clock modules.It can use two-way ranging or TDOA positioning system, positioning accuracy of 10cm, data transmission rate of up to 6.8Mbps, widely used in nursing homes, parking lots and other fields.
+ 
+UWB positioning technology has significant advantages such as large system capacity, fast transmission speed, low transmission power, high multi-path resolution, good system confidentiality, high positioning accuracy, and strong penetrating ability.
+Features
+Simple integration, no RF design required
+Using RTLS infrastructure to expand the communication range
+Support high label density
+Comply with IEEE 802.15.4-2011 UWB standard
+Support 4 channels from 3.5 GHz to 6.5 GHz
+Programmable transmit power
+Power supply 2.8 V to 3.6 V
+Power consumption in sleep mode<1mA
+Support two-way ranging and TDOA
+Support SPI interface
+Data rate 110 kbps, 850 kbps, 6.8 Mbps
+ 
+Features
+Protocol standard: SPI
+Supply Voltage: 2.8~3.6V, 3.3V default
+Frequency Range: 3.5-6.8GHZ（±0.2)MM
+Operating Temperature: -40℃~85℃
+Transmitting Power: 802.11b: 16dBm±2dB, 802.11g: 16±2dBm, 802.11n: 16±2dBm
+ 
+Package Includes:
+1 x UWB Indoor Positioning Module BU01
